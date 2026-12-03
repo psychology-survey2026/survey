@@ -26,11 +26,12 @@
     "https://forms.gle/wmPm29hCZLoQdsmy9"
     ];
     
-    const url = urls[Math.floor(Math.random() * urls.length)];
+    const random = new Uint32Array(1);
+　　crypto.getRandomValues(random);
+　　const url = urls[random[0] % 2];
 
     document.getElementById("surveyLink").href = url;
-
-    alert("抽選結果：" + url);
+    
 window.location.replace(url);
   </script>
 </body>
