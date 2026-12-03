@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -22,17 +23,17 @@
 
   <script>
     const urls = [
-    "https://forms.gle/f2H4rktagJjMaux27",
-    "https://forms.gle/wmPm29hCZLoQdsmy9"
+      "https://forms.gle/f2H4rktagJjMaux27",
+      "https://forms.gle/wmPm29hCZLoQdsmy9"
     ];
-    
+
     const random = new Uint32Array(1);
-　　crypto.getRandomValues(random);
-　　const url = urls[random[0] % 2];
+    crypto.getRandomValues(random);
+    const url = urls[random[0] % 2];
 
     document.getElementById("surveyLink").href = url;
-    
-window.location.replace(url);
+
+    window.location.replace(url);
   </script>
 </body>
 </html>
